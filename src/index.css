@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+    
+    --color-brownOrange: #FF6B35;
+    --color-darkGray: #1A1A1A;
+    --color-lightGray: #F5F5F5;
+
+}
+
+.scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(245, 245, 245, 0.5) rgba(26, 26, 26, 0.5);
+}
