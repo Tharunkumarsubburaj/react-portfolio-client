@@ -2,9 +2,9 @@
 import { useParams } from "react-router-dom";
 import { slugify } from "../../utils/slugify";
 
-import todoList from "/Projects/todo-list.png";
+import planora from "/Projects/planora.png";
 import youtubePage from "/Projects/youtube-homepage.png";
-import stonePaperScissor from "/Projects/stone-paper-scissor.png";
+import vantora from "/Projects/vantora.png";
 import currencyConverter from "/Projects/currency-converter.png";
 import { ArrowRight } from "lucide-react";
 
@@ -25,12 +25,12 @@ export type Project = {
 const projectList: Project[] = [
   {
     id: 1,
-    title: "Todo List",
-    alt: "Todo List Application",
+    title: "Planora",
+    alt: "planora",
     description:
       "A simple and intuitive todo list application to manage tasks efficiently. And uses the full list to diaply all th concept in the screen",
-    image: todoList,
-    link: "https://tharunkumarsubburaj.github.io/to-do-list/",
+    image: planora,
+    link: "https://planora-eight-pied.vercel.app/",
     techStacks: ["React", "TypeScript", "CSS"],
     newSkills: ["State Management", "Component Design"],
     briefExplanation:
@@ -51,12 +51,12 @@ const projectList: Project[] = [
   },
   {
     id: 3,
-    title: "Stone Paper Scissor",
-    alt: "Stone Paper Scissor Application",
+    title: "Vantora",
+    alt: "vantora",
     description:
-      "A simple and intuitive todo list application to manage tasks efficiently.",
-    image: stonePaperScissor,
-    link: "https://tharunkumarsubburaj.github.io/Stone-Paper-Scissor/",
+      "A simple billing software to manage the income and profit of the food shop in the simple way.",
+    image: vantora,
+    link: "https://vantoras.netlify.app/",
     techStacks: ["JavaScript", "HTML", "CSS"],
     newSkills: ["Game Logic", "User Interaction"],
     briefExplanation:
@@ -106,7 +106,7 @@ export default function ProjectBanner() {
             <h2 className=" text-xs sm:text-base mb-2">
               {project.description}
             </h2>
-            <button 
+            <button
               className=" bg-brownOrange/80 text-lightGray p-3 rounded-xl flex gap-2 text-lg items-center hover:bg-brownOrange transition"
               onClick={() => window.open(project.link, "_blank")}
             >

@@ -1,6 +1,6 @@
-import todoList from "/Projects/todo-list.png";
+import planora from "/Projects/planora.png";
 import youtubePage from "/Projects/youtube-homepage.png";
-import stonePaperScissor from "/Projects/stone-paper-scissor.png";
+import vantora from "/Projects/vantora.png";
 import currencyConverter from "/Projects/currency-converter.png";
 import { MoveUpRight } from "lucide-react";
 import { slugify } from "../../utils/slugify";
@@ -13,35 +13,35 @@ export default function Projects() {
   const projectList = [
     {
       id: 1,
-      title: "Todo List",
-      alt: "Todo List Application",
-      description: "A simple and intuitive todo list application to manage tasks efficiently. And uses the full list to diaply all th concept in the screen",
-      image: todoList,
-      link: "",
+      title: "Planora",
+      alt: "planora",
+      description: "A simple and intuitive task management application to manage tasks efficiently. And uses the full list to diaply all th concept in the screen",
+      image: planora,
+      link: "https://planora-eight-pied.vercel.app/",
     },
     {
       id: 2,
-      title: "Youtube Homepage Clone",
-      alt: "Youtube Homepage Clone Application",
-      description: "A simple and intuitive todo list application to manage tasks efficiently.",
-      image: youtubePage,
-      link: "",
+      title: "Vantora",
+      alt: "vantora",
+      description: "A simple billing software to manage the income and profit of the food shop in the simple way.",
+      image: vantora,
+      link: "https://vantoras.netlify.app/",
     },
     {
       id: 3,
-      title: "Stone Paper Scissor",
-      alt: "Stone Paper Scissor Application",
-      description: "A simple and intuitive todo list application to manage tasks efficiently.",
-      image: stonePaperScissor,
-      link: "",
-    },
-    {
-      id: 4,
       title: "Currency Converter",
       alt: "Currency Converter Application",
       description: "A simple and intuitive todo list application to manage tasks efficiently.",
       image: currencyConverter,
       link: "https://tharunkumarsubburaj.github.io/Curency-Conventer/",
+    },
+    {
+      id: 4,
+      title: "Youtube Homepage Clone",
+      alt: "Youtube Homepage Clone Application",
+      description: "A simple and intuitive todo list application to manage tasks efficiently.",
+      image: youtubePage,
+      link: "",
     },
   ];
 
@@ -61,7 +61,7 @@ export default function Projects() {
               const slug = slugify(project.title);
               return(
                 <div key={index} onClick={() => navigate(`/projects/${slug}`)} className="bg-lightGray/5 relative border border-lightGray/50 rounded-2xl p-1 flex flex-col items-center">
-                  <img src={project.image} alt={project.alt} className=" h-100 object-cover rounded-2xl " />
+                  <img src={project.image} alt={project.alt} className=" object-cover rounded-2xl " />
                   <div className=" absolute space-x-5 flex items-end bg-black/30 backdrop-blur-xs rounded-2xl justify-between w-full px-[5%] sm:px-[3%] pb-[4%] h-full top-0 left-0 ">
                     <div>
                       <h3 className="text-lg font-semibold mb-2">{project.title}</h3>

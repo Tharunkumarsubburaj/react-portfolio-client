@@ -25,7 +25,7 @@ export default function About() {
             {/* front card */}
             <div className="relative h-[420px] w-[280px] bg-[#d1d5db] rounded-md flex items-end justify-   overflow-hidden">
               <img
-                src="/Home/my-pic.jpg"
+                src="/Home/my-pic.jpeg"
                 alt="Tharun Kumar"
                 className="h-full object-cover"
               />

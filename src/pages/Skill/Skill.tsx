@@ -7,6 +7,12 @@ import mongodb from "/Skils/mongodb.svg";
 import mysql from "/Skils/mysql.svg";
 import expressjs from "/Skils/expressjs.svg";
 import nestjs from "/Skils/nestjs.svg";
+import reactredux from "/Skils/Redux.svg"
+import nodejs from "/Skils/Node.js.svg";
+import prisma from "/Skils/prisma.svg";
+import vscode from "/Skils/VSCode.svg";
+import github from "/Skils/GitHub.svg";
+import git from "/Skils/Git.svg";
 import type { Category, StackItem } from "../../types/Skill";
 import { useMemo, useState } from "react";
 
@@ -42,6 +48,12 @@ const stackItems: StackItem[] = [
     category: "frontend",
   },
   {
+    name: "React Redux",
+    description: "React framework for server-side rendering and static site generation.",
+    icon: reactredux,
+    category: "frontend",
+  },
+  {
     name: "MongoDB",
     description: "NoSQL database for flexible and scalable data storage.",
     icon: mongodb,
@@ -69,10 +81,38 @@ const stackItems: StackItem[] = [
     category: "backend",
   },
   {
+    name: "Node.js",
+    description:
+      "JavaScript runtime built on Chrome's V8 engine for building scalable server-side applications.",
+    icon: nodejs,
+    category: "backend",
+  },
+  {
+    name: "Prisma",
+    description:
+      "JavaScript runtime built on Chrome's V8 engine for building scalable server-side applications.",
+    icon: prisma,
+    category: "backend",
+  },
+  {
     name: "Visual Studio Code",
     description:
       "Cross-platform source-code editor developed by Microsoft for Windows, macOS, and Linux.",
-    icon: nestjs,
+    icon: vscode,
+    category: "tools",
+  },
+  {
+    name: "GitHub",
+    description:
+      "Cloud-based platform for hosting, reviewing, and collaborating on Git repositories.",
+    icon: github,
+    category: "tools",
+  },
+  {
+    name: "Git",
+    description:
+      "Distributed version control system for tracking changes in source code during development.",
+    icon: git,
     category: "tools",
   },
 ];

@@ -57,9 +57,9 @@ export default function NavBar() {
       <header className="flex justify-between items-center rounded-2xl bg-lightGray/10 sm:bg-transparent border sm:border-0 border-lightGray px-4 md:px-0 p-4 text-lightGray fixed top-[2%] left-0 w-[94%] mx-[calc(3%)] backdrop-blur-xs z-50">
         <div>
           <img
-            src="/Home/my-pic.jpg"
+            src="/logo-hd-Photoroom.png"
             alt="Logo"
-            className="size-8"
+            className="size-8 sm:size-10"
             onClick={() => scrollToSection("home")}
           />
         </div>

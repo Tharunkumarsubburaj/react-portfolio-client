@@ -46,7 +46,7 @@ export default function Home() {
             "
           >
             <img
-              src="/Home/my-pic.jpg"
+              src="/Home/my-pic-2.jpeg"
               alt="Tharun Kumar"
               className="relative z-10 size-42 lg:size-80 object-cover rounded-full"
             />
